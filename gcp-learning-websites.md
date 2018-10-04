@@ -1,0 +1,13 @@
+Welcome to the Google-cloud-platform wiki!
+
+(**sample video** for the **google cloud platform**)
+
+> https://cloud.google.com/blog/products/gcp/google-cloud-dataprep-is-now-a-public-beta
+
+(it gives the **quick start** for the **google cloud prep**)
+
+> https://cloud.google.com/dataprep/docs/quickstarts/quickstart-dataprep
+
+> https://cloud.google.com/dataprep/
+
+> https://www.youtube.com/watch?v=Q5GuTIgmt98&amp=&feature=youtu.be
