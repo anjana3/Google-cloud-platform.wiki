@@ -10,4 +10,6 @@ Welcome to the Google-cloud-platform wiki!
 
 > https://cloud.google.com/dataprep/
 
+(**Explanation** of the google product manager with clear visual **how it works**)
+
 > https://www.youtube.com/watch?v=Q5GuTIgmt98&amp=&feature=youtu.be
