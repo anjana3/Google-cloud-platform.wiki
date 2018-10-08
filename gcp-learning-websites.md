@@ -18,6 +18,6 @@ Welcome to the Google-cloud-platform wiki!
 
 > https://www.youtube.com/watch?v=9unqufuUCeY
 
-**(It has all functions to write the recipes in the google ****cloud prep)**
+**(It has all functions to write the recipes in the google cloud prep)**
 
 > https://cloud.google.com/dataprep/docs/html/MULTIPLY-Function_57344689 
