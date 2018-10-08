@@ -21,3 +21,9 @@ Welcome to the Google-cloud-platform wiki!
 **(It has all functions to write the recipes in the google cloud prep)**
 
 > https://cloud.google.com/dataprep/docs/html/MULTIPLY-Function_57344689 
+
+> https://cloud.google.com/dataprep/docs/html/Add-Two-Columns_90112076
+
+> https://cloud.google.com/dataprep/docs/html/Transform-Basics_57344544
+
+> https://cloud.google.com/dataprep/docs/html/Recipe-Panel_57344894
