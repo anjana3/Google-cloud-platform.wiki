@@ -31,3 +31,7 @@ Welcome to the Google-cloud-platform wiki!
 **(example to handle the data prep)**
 
 > https://medium.com/google-cloud/google-cloud-dataprep-data-handling-made-easier-79d7c35fbbe7
+
+**(how to detect the anomalies in the data set)**
+
+> https://cloud.google.com/dataprep/docs/html/Locate-Outliers_57344572
