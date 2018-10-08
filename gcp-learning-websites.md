@@ -13,3 +13,7 @@ Welcome to the Google-cloud-platform wiki!
 (**Explanation** of the google product manager with clear visual **how it works**)
 
 > https://www.youtube.com/watch?v=Q5GuTIgmt98&amp=&feature=youtu.be
+
+(it shows how to **execute** the **jobs** in **gcp**)
+
+> https://www.youtube.com/watch?v=9unqufuUCeY
