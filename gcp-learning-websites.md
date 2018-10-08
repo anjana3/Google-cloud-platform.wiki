@@ -35,3 +35,7 @@ Welcome to the Google-cloud-platform wiki!
 **(how to detect the anomalies in the data set)**
 
 > https://cloud.google.com/dataprep/docs/html/Locate-Outliers_57344572
+
+**(for the transforms in gcp)**
+
+> https://cloud.google.com/dataprep/docs/html/Pivot-Transform_57344645
