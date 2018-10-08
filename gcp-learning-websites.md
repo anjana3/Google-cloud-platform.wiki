@@ -27,3 +27,7 @@ Welcome to the Google-cloud-platform wiki!
 > https://cloud.google.com/dataprep/docs/html/Transform-Basics_57344544
 
 > https://cloud.google.com/dataprep/docs/html/Recipe-Panel_57344894
+
+**(example to handle the data prep)**
+
+> https://medium.com/google-cloud/google-cloud-dataprep-data-handling-made-easier-79d7c35fbbe7
