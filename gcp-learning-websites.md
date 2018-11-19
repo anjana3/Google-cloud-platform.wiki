@@ -1,5 +1,9 @@
 Welcome to the Google-cloud-platform wiki!
 
+**(quck video and best video to show how to load the data from big query into gcp)**
+
+> https://www.coursera.org/lecture/gcp-exploring-preparing-data-bigquery/lab-walkthrough-connecting-bigquery-data-to-cloud-dataprep-zLwGo
+
 (**sample video** for the **google cloud platform**)
 
 > https://cloud.google.com/blog/products/gcp/google-cloud-dataprep-is-now-a-public-beta
