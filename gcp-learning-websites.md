@@ -4,6 +4,8 @@ Welcome to the Google-cloud-platform wiki!
 
 > https://www.coursera.org/lecture/gcp-exploring-preparing-data-bigquery/lab-walkthrough-connecting-bigquery-data-to-cloud-dataprep-zLwGo
 
+> https://www.youtube.com/watch?v=9unqufuUCeY
+
 (**sample video** for the **google cloud platform**)
 
 > https://cloud.google.com/blog/products/gcp/google-cloud-dataprep-is-now-a-public-beta
